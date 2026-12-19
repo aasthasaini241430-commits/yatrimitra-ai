@@ -1,0 +1,46 @@
+description,category,priority,department
+Fan is not working,Electrical,High,Electrical
+Light is not working,Electrical,High,Electrical
+Charging socket is broken,Electrical,High,Electrical
+Fire in train coach,Electrical,Critical,Electrical
+AC is not working,Electrical,Medium,Electrical
+Fan making unusual noise,Electrical,Medium,Electrical
+Electric switch is damaged,Electrical,High,Electrical
+Coach lights are not working,Electrical,Medium,Electrical
+Power supply is unavailable,Electrical,High,Electrical
+Short circuit in coach,Electrical,Critical,Electrical
+Electric wire is hanging,Electrical,High,Electrical
+Mobile charging point is not working,Electrical,Low,Electrical
+Toilet is dirty,Housekeeping,Medium,Housekeeping
+Washroom is blocked,Housekeeping,High,Housekeeping
+No drinking water,Housekeeping,High,Housekeeping
+Garbage in coach,Housekeeping,Medium,Housekeeping
+Toilet smells very bad,Housekeeping,Medium,Housekeeping
+Dustbin is overflowing,Housekeeping,Medium,Housekeeping
+Washbasin is broken,Housekeeping,Medium,Housekeeping
+Coach floor is dirty,Housekeeping,Low,Housekeeping
+Water tap is leaking,Housekeeping,Medium,Housekeeping
+Cleaning staff is unavailable,Housekeeping,Low,Housekeeping
+Washroom has no water,Housekeeping,High,Housekeeping
+Someone stole my luggage,Security,High,Security
+Passenger harassment,Security,High,Security
+Fight between passengers,Security,High,Security
+Robbery inside train,Security,Critical,Security
+Someone is threatening passengers,Security,High,Security
+Suspicious person in coach,Security,High,Security
+My bag has been stolen,Security,High,Security
+Passenger is creating disturbance,Security,Medium,Security
+Unauthorized person entered coach,Security,High,Security
+Someone is behaving aggressively,Security,High,Security
+Emergency security assistance needed,Security,Critical,Security
+Train is running late,Other,Medium,General
+Seat is damaged,Other,Medium,General
+Coach is overcrowded,Other,High,General
+Need railway assistance,Other,Low,General
+My seat is occupied by someone else,Other,Medium,General
+Train coach information is incorrect,Other,Low,General
+Train stopped unexpectedly,Other,High,General
+I cannot find my coach,Other,Low,General
+My reservation details are incorrect,Other,Medium,General
+Train platform information is missing,Other,Low,General
+Need help regarding ticket refund,Other,Low,General
